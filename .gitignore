@@ -1,0 +1,13 @@
+venv/
+.history/
+
+*.db
+
+__pycache__/
+*.pyc
+
+data/processed/*.csv
+
+reports/*.png
+reports/*.html
+reports/*.csv
